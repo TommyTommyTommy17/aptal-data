@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-11-25",
+ "checkedAt": "2026-12-11",
  "note": "航空会社の発表と航空ニュースの記事で、機番を確認できたものだけを載せる。塗装は予告なく終わることがある。",
  "aircraft": [
   {
@@ -33,10 +33,10 @@
    "type": "737-800",
    "since": "2026-12-12",
    "until": null,
-   "source": "https://www.traicy.com/posts/20261120388731/",
-   "sourceDate": "2026-11-20",
+   "source": "https://www.traicy.com/posts/20261211395882/",
+   "sourceDate": "2026-12-11",
    "status": "就航前",
-   "note": "2026-12-12 に就航の予定。初便は羽田発能登行き"
+   "note": "2026-12-11 に羽田で公開。12-12 に就航の予定。初便は羽田発能登行き"
   },
   {
    "airline": "ANA",
@@ -99,6 +99,18 @@
    "note": "就航時の記事で確認。今も続いているかは確かめられていない"
   },
   {
+   "airline": "ANA",
+   "name": "ちいかわジェット",
+   "registration": "JA609A",
+   "type": "767-300",
+   "since": "2026-10-19",
+   "until": null,
+   "source": "https://travel.watch.impress.co.jp/docs/news/2145898.html",
+   "sourceDate": "2026-10-06",
+   "status": "確認済み",
+   "note": "デカール。初便は羽田発長崎行き。羽田発着の国内線"
+  },
+  {
    "airline": "JAL",
    "name": "JAL Jubilee Express（東京ディズニーシー 25 周年）",
    "registration": "JA339J",
@@ -116,7 +128,7 @@
    "registration": "JA344J",
    "type": "737-800",
    "since": "2026-11-07",
-   "until": null,
+   "until": "2027 年 9 月末ごろまで",
    "source": "https://www.aviationwire.jp/archives/353961",
    "sourceDate": "2026-11-06",
    "status": "確認済み",
